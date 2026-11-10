@@ -1,6 +1,6 @@
-const CACHE = "tareas-v1";
+const CACHE = "tareas-v3";
 const ARCHIVOS = [
-  "./", "./index.html", "./styles.css", "./app.js",
+  "./", "./index.html", "./styles.css", "./app.js", "./db.js",
   "./manifest.json", "./icon-192.png", "./icon-512.png"
 ];
 
