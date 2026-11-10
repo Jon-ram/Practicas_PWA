@@ -1,0 +1,10 @@
+{
+  "name": "PWA Pedidos Offline",
+  "short_name": "Pedidos",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0e17",
+  "theme_color": "#0891b2",
+  "lang": "es",
+  "icons": []
+}
