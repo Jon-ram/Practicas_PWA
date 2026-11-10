@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0284c7">
+  <title>Mis Tareas PWA</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>📝 Mis Tareas</h1>
+      <span id="estado-red" class="badge">Online</span>
+    </header>
+
+    <form id="form-tarea">
+      <input type="text" id="texto" placeholder="Escribe una tarea o nota..." required autocomplete="off">
+      <button type="submit">Agregar</button>
+    </form>
+
+    <p id="contador" class="contador"></p>
+    <ul id="lista"></ul>
+
+    <button id="btn-limpiar" class="secundario">Borrar todo</button>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
