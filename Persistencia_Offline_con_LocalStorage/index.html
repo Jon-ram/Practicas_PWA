@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0284c7">
-  <title>Mis Tareas PWA</title>
+  <title>PWA Offline: LocalStorage + IndexedDB</title>
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icon-192.png">
   <link rel="stylesheet" href="styles.css">
@@ -12,21 +12,45 @@
 <body>
   <main class="app">
     <header>
-      <h1>📝 Mis Tareas</h1>
+      <h1>📦 PWA Offline</h1>
       <span id="estado-red" class="badge">Online</span>
     </header>
 
-    <form id="form-tarea">
-      <input type="text" id="texto" placeholder="Escribe una tarea o nota..." required autocomplete="off">
-      <button type="submit">Agregar</button>
-    </form>
+    <!-- Paso 2: LocalStorage (preferencias) -->
+    <section class="card">
+      <h2>Preferencias <small>(LocalStorage)</small></h2>
+      <div class="fila">
+        <button id="btn-tema" class="secundario">Cambiar tema</button>
+        <label class="toggle">
+          <input type="checkbox" id="chk-conexion"> Estoy en línea
+        </label>
+      </div>
+    </section>
 
-    <p id="contador" class="contador"></p>
-    <ul id="lista"></ul>
+    <!-- LocalStorage (tareas) -->
+    <section class="card">
+      <h2>Tareas <small>(LocalStorage)</small></h2>
+      <form id="form-tarea">
+        <input type="text" id="texto" placeholder="Escribe una tarea..." required autocomplete="off">
+        <button type="submit">Agregar</button>
+      </form>
+      <p id="contador" class="contador"></p>
+      <ul id="lista"></ul>
+      <button id="btn-limpiar" class="secundario">Borrar todas las tareas</button>
+    </section>
 
-    <button id="btn-limpiar" class="secundario">Borrar todo</button>
+    <!-- Pasos 3 y 4: IndexedDB (pedidos) -->
+    <section class="card">
+      <h2>Pedidos <small>(IndexedDB)</small></h2>
+      <form id="form-pedido">
+        <input type="text" id="item" placeholder="Ej. Licencia PWA" required autocomplete="off">
+        <button type="submit">Agregar</button>
+      </form>
+      <ul id="lista-pedidos"></ul>
+    </section>
   </main>
 
+  <script src="db.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
