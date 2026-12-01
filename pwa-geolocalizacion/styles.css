@@ -44,3 +44,15 @@ button:active { opacity: .8; }
   border-radius: 12px;
   border: 1px solid #cbd5e1;
 }
+
+.opciones { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem; }
+.opciones input[type="number"] { width: 5rem; padding: .25rem; }
+
+#distancia {
+  font-weight: bold;
+  background: #fff7ed;
+  border-left: 4px solid #ea580c;
+  padding: .75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
