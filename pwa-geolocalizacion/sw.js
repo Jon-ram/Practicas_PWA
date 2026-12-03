@@ -1,4 +1,4 @@
-const CACHE_NAME = 'geopwa-sem13-v4';
+const CACHE_NAME = 'geopwa-sem13-v5';
 const ASSETS = [
   './',
   './index.html',

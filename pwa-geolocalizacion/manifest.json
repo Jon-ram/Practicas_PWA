@@ -1,6 +1,6 @@
 {
-  "name": "GeoPWA UTXJ",
-  "short_name": "GeoPWA",
+  "name": "Geolocalización PWA",
+  "short_name": "Geolocalización",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
